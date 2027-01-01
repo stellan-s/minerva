@@ -6,6 +6,7 @@ Gör provet när alla berörda vet att uppkopplingen tillfälligt kan försvinna
 - [ ] Öppna startsidan från två telefoner. Kontrollera att bilder, typsnitt och kartor visas.
 - [ ] Sök efter en artikel i engelska Wikipedia och kontrollera att en illustration laddas.
 - [ ] Öppna en svensk handlingsplan direkt utan sökning eller inloggning.
+- [ ] Öppna sparade kris- och krigsbroschyrer på telefon i flygplansläge utan wifi. Prova bokmärken för varningssystem, skyddsrum och hemberedskap samt läs ett avsnitt på papper.
 - [ ] Zooma till en sparad plats på kartan. Kontrollera att önskade detaljnivåer finns.
 - [ ] Stäng av server och wifi. Öppna akutblad och navigera direkt i telefonen.
 - [ ] Öppna filer på reservmediet från en dator utan internet. Kontrollera ZIM, PDF och kartor.

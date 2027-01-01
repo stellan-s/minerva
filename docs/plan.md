@@ -2,7 +2,7 @@
 
 ## 1. När servern är avstängd
 
-Börja med lokala akutblad, kartor och viktiga nummer på varje telefon. Skriv ut handlingsplaner, familjens kontaktblad och en närkarta. Öva i flygplansläge. Förvara privata uppgifter separat.
+Börja med lokala akutblad, kartor och viktiga nummer på varje telefon. Lägg också myndighetens kris- och krigsbroschyrer direkt på telefonerna och reservmediet enligt [källförteckningen](beredskap.md). Skriv ut handlingsplaner, familjens kontaktblad och en närkarta. Öva i flygplansläge. Förvara privata uppgifter separat.
 
 ## 2. Gemensamt bibliotek
 
