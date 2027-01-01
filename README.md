@@ -23,6 +23,12 @@ Använd 500 GB som riktvärde för lagringen på huvudservern. En ny utgåva av 
 
 Checklistan har en egen P1-del för **Om krisen eller kriget kommer** på svenska, lätt svenska och engelska. Svenska är grundvalet; övriga versioner väljs efter behov. PDF-filerna är inte medföljande offlineinnehåll. Hämta myndighetens original enligt [källförteckningen](docs/beredskap.md) och spara under `data/beredskap/`. Prova dem på telefon och reserv-USB innan du bockar av.
 
+Hämta de fyra listade broschyrerna från projektroten med `python3 scripts/hamta_broschyrer.py`. Skriptet kräver Python 3 och internet. Det sparar PDF-filer och en källogg under `data/beredskap/`.
+
+På macOS använder skriptet `/etc/ssl/cert.pem` om Pythons standardlager saknar CA-certifikat. Certifikat och värdnamn verifieras fortfarande. Egna inställningar i `SSL_CERT_FILE` och `SSL_CERT_DIR` behålls.
+
+Nedladdat innehåll hålls lokalt. `.gitignore` undantar både katalogen `data/` och alla PDF-filer (`*.pdf`), så broschyrerna följer inte med vid commit, push eller kloning av repot. Hämta dem separat på varje installation, eller kopiera dem från innehållsdisken eller en säkerhetskopia. Git versionshanterar checklistan, källförteckningen och skripten.
+
 ## Projektstatus
 
 Checklistan finns idag. Serverinstallationen, den gemensamma sökningen och kartvisningen är planerade. Projektet har inga beroenden till VIKING eller Project N.O.M.A.D.

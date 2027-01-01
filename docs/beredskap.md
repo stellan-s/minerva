@@ -23,7 +23,7 @@ Källsidor kontrollerade 1 januari 2027. Utgivare: Myndigheten för civilt förs
 4. Kopiera PDF-filerna till varje telefon och reserv-USB. Stäng av wifi och mobildata och öppna filerna i en lokal PDF-läsare. Prova sökning och bokmärken. Skriv ut svenska huvudversionen.
 5. Följ projektets halvårskontroll. Hämta nya versioner separat och byt först när de går att läsa offline. Uppdatera därefter telefoner, papper och reservkopia.
 
-PDF-filer och `data/` är redan undantagna från Git. Originalen ingår inte i repot och är ännu inte hämtade i denna ändring. Broschyrerna räknas en gång inom de 100 MB som budgeterats för beredskap och hushållsblad; mät faktiskt utrymme efter hämtning. Företagsbroschyren är ett valfritt tillägg utanför grundurvalet.
+PDF-filer och `data/` är redan undantagna från Git. Originalen hämtas separat med `python3 scripts/hamta_broschyrer.py` och följer inte med vid kloning. Vid den lokala kontrollen 1 januari 2027 fanns alla fyra filer: rätt titlar och språk, 32 PDF-sidor vardera och totalt cirka 20,3 MB. Samtliga 128 sidor gick att rendera utan fel, texten gick att extrahera och visuella stickprov var läsbara. Kopior på telefon och reserv-USB återstår att prova. Broschyrerna räknas en gång inom de 100 MB som budgeterats för beredskap och hushållsblad. Företagsbroschyren är ett valfritt tillägg utanför grundurvalet.
 
 ## Bokmärken i svenska MCF0212
 
