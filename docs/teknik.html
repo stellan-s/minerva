@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minerva · Felsökning och återställning</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;color:#172125;background:#faf9f5;max-width:860px;margin:2rem auto;padding:0 1rem}
+h1,h2,h3{line-height:1.2}h2{margin-top:2.5rem}a{color:#17547a}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{text-align:left;vertical-align:top;padding:.65rem;border:1px solid #ccc}th{background:#eee}
+pre{background:#eeede7;padding:1rem;overflow-x:auto;font-size:.9em}code{overflow-wrap:anywhere}aside{border-left:4px solid #7e633b;padding:.5rem 1rem;background:#f0eadc}li{margin:.5rem 0}
+@media(max-width:600px){body{font-size:16px}th,td{padding:.35rem;font-size:.9em}}
+@media print{body{background:white;font:11pt/1.45 sans-serif;margin:0;max-width:none}h2,h3{break-after:avoid}tr,pre,aside{break-inside:avoid}pre{white-space:pre-wrap}nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>Minerva: felsökning och återställning</h1>
+<p>Utgåva 2 januari 2027. Egen snabbmanual för Raspberry Pi, SSD och offlinebiblioteket. Sidan har inga externa resurser och kan öppnas som en lokal fil eller skrivas ut.</p>
+<aside><strong>Installationen är ännu inte gjord.</strong> Guiden beskriver kontroller och förberedelser. Verkliga adresser, tjänstenamn, portar och sökvägar fylls i på systemkortet under installationen. Återställningen måste sedan provas på reservutrustning.</aside>
+</header>
+<nav aria-label="Innehåll"><ul>
+<li><a href="#start">Börja här när något slutar fungera</a></li>
+<li><a href="#symtom">Symtom och nästa kontroll</a></li>
+<li><a href="#kommandon">Kommandon på Pi:n</a></li>
+<li><a href="#filer">Fel i PDF, ZIM eller nedladdning</a></li>
+<li><a href="#aterstallning">Återställning och reservpaket</a></li>
+<li><a href="#manualer">Tekniska originalmanualer att spara</a></li>
+</ul></nav>
+
+<h2 id="start">Börja här när något slutar fungera</h2>
+<ol>
+<li><strong>Behöver du innehållet direkt?</strong> Öppna telefonkopian eller reservdisken från en dator. Servern behöver inte repareras först.</li>
+<li>Kontrollera att Pi, SSD och router har ström. Prova bibliotekets sparade lokala IP-adress i stället för namnet <code>minerva.local</code>. Telefonen och Pi:n måste vara i samma lokala nät; gästnät kan hindra kontakt mellan enheter.</li>
+<li>Prova från en andra enhet. Om bara en telefon misslyckas, kontrollera dess wifi, VPN och webbläsare. Om IP fungerar men namn misslyckas är namnuppslagningen nästa steg.</li>
+<li>Prova SSH, eller anslut skärm och USB-tangentbord om nätet inte fungerar. Läs status och loggar nedan innan du ändrar något.</li>
+<li>Ändra en sak i taget och anteckna resultatet på systemkortet. Spara loggar före en eventuell omstart.</li>
+</ol>
+<p>Internet och ett fungerande lokalt wifi är olika saker. Routern behöver ström även när internet ligger nere. En separat hotspot på Pi:n är inte installerad eller förutsatt här.</p>
+
+<h2 id="symtom">Symtom och nästa kontroll</h2>
+<table>
+<thead><tr><th>Symtom</th><th>Kontrollera först</th><th>Nästa steg</th></tr></thead>
+<tbody>
+<tr><td>Pi:n verkar helt död</td><td>Nätuttag, nätaggregat, kontakt och lysdioder.</td><td>Prova ett känt fungerande Pi 5-nätaggregat. En strömlampa bevisar inte att operativsystemet startat.</td></tr>
+<tr><td>Ström finns, men inget system startar</td><td>Skärmens startdiagnostik, SSD-kabel och startmedium.</td><td>Anteckna fel eller blinkmönster och slå upp det i den sparade Pi-manualen. Prova ett separat, redan testat startmedium. Behåll originaldisken orörd.</td></tr>
+<tr><td>SSD försvinner eller Pi:n startar om</td><td>USB-/strömfel i kärnloggen, kabel, extra USB-enheter och kylning.</td><td>Stäng av före kabelbyte på startdisken. Prova en annan datakabel och minska lasten. Pi 5 har mindre USB-strömbudget med ett 3 A-aggregat än med ett kompatibelt 5 A-aggregat.</td></tr>
+<tr><td>Ingen kontakt från telefonen</td><td>Rätt wifi och lokal IP, routerns enhetslista, nätverkskabel och gästnät.</td><td>Prova Ethernet och en andra klient. Om nätet är borta, använd skärm/tangentbord på Pi:n och läs adressen där.</td></tr>
+<tr><td>SSH fungerar men startsidan är nere</td><td>Webbtjänstens status, port och logg enligt systemkortet.</td><td>Prova tjänsten lokalt på Pi:n. Lokalt svar men inget svar från telefonen pekar mot adressbindning, brandvägg eller nätisolering.</td></tr>
+<tr><td>PDF fungerar men Wikipedia saknas</td><td>Kiwix-tjänsten, ZIM-filens sökväg, behörigheter och diskens montering.</td><td>Prova samma ZIM i en fristående Kiwix-läsare från reservkopian. Kontrollera filen med hämtaren om den finns i katalogen.</td></tr>
+<tr><td>Disk full eller skrivskyddad</td><td><code>df</code>, <code>findmnt</code> och kärnloggen.</td><td>Pausa nya hämtningar. Behåll fungerande original. Vid I/O- eller filsystemfel: använd reservkopian och undvik fler skrivningar. Kör inte filsystemreparation på ett monterat filsystem.</td></tr>
+<tr><td>Allt är långsamt</td><td>Temperatur, belastning, minne, diskfel och ledigt utrymme.</td><td>Prova en klient och en liten lokal fil. Kontrollera fläkt och ventilation. Temperatur och tidigare strömproblem är skilda saker.</td></tr>
+</tbody></table>
+
+<h2 id="kommandon">Kommandon på Pi:n</h2>
+<p>Kör följande i Pi:ns terminal, lokalt eller via SSH. De läser status och ändrar inga inställningar. <code>sudo</code> kan krävas för fullständiga loggar och processuppgifter. Kommandona är avsedda för Raspberry Pi OS; de är ännu inte provade på vår installation.</p>
+<h3>System, nät och diskar</h3>
+<pre><code>cat /etc/os-release
+uname -m
+uptime
+free -h
+hostname -I
+ip -br address
+ip route
+lsblk -o NAME,SIZE,FSTYPE,LABEL,UUID,MOUNTPOINTS
+findmnt
+df -h
+df -i</code></pre>
+<p><code>hostname -I</code> kan visa flera adresser. Jämför med nätkort, router och systemkort. En USB-enhet som syns i <code>lsblk</code> är inte automatiskt monterad. Kontrollera rätt sökväg med <code>findmnt</code>. Kontrollera även att SSD:n verkligen är monterad före återställning; annars kan kopieringen fylla systemdisken.</p>
+<h3>Tjänster och fel</h3>
+<pre><code>systemctl --failed --no-pager
+systemctl list-units --type=service --all --no-pager
+sudo ss -ltnp
+sudo journalctl -b -p warning -n 100 --no-pager
+sudo journalctl -k -b -n 100 --no-pager</code></pre>
+<p>Byt <code>TJANST.service</code> mot tjänstens faktiska namn från systemkortet:</p>
+<pre><code>systemctl status TJANST.service --no-pager
+systemctl cat TJANST.service
+sudo journalctl -u TJANST.service -b -n 100 --no-pager</code></pre>
+<p><code>systemctl cat</code> visar hur tjänsten startas, inklusive användare och sökvägar. En lyssnande tjänst på <code>127.0.0.1</code> nås bara lokalt om ingen annan tjänst förmedlar trafiken. Prova den lokala HTTP-adressen och porten från systemkortet med <code>curl -I --max-time 5 'http://127.0.0.1:PORT/'</code>; byt <code>PORT</code>. Även ett HTTP-felsvar visar att en server svarar.</p>
+<h3>Ström och temperatur</h3>
+<pre><code>vcgencmd measure_temp
+vcgencmd get_throttled</code></pre>
+<p><code>get_throttled</code> ger en bitmask: <code>0x0</code> innebär inga rapporterade flaggor. Bit 0 anger underspänning nu och bit 16 att underspänning har inträffat sedan start. Bit 1–3 avser frekvensbegränsning, strypning och mjuk temperaturgräns; bit 17–19 är motsvarande historik. Flera flaggor kan vara satta. Frånvaro av flaggor utesluter inte kabel- eller SSD-fel. Se även <a href="https://github.com/raspberrypi/utils/blob/master/vcgencmd/vcgencmd.1">Raspberry Pis kommandomanual för vcgencmd</a>.</p>
+<h3>Kontrollerad omstart</h3>
+<p>Efter att du läst felet och sparat loggen kan en enskild tjänst startas om med <code>sudo systemctl restart TJANST.service</code>. Läs status igen. För avstängning: <code>sudo poweroff</code>. Vänta tills systemet stängts av innan ström eller startdisk kopplas bort. Upprepade strömavbrott är ingen felsökningsmetod.</p>
+
+<h2 id="filer">Fel i PDF, ZIM eller nedladdning</h2>
+<p>Kör från Minervas projektmapp på den dator som har biblioteket. Exemplen använder standardmappen <code>data/</code>; lägg till rätt <code>--dest</code> för extern disk.</p>
+<pre><code># Kontrollera vanliga P1-filer utan nät; kräver Python 3
+python3 scripts/hamta_p1.py --verify
+
+# Kontrollera bara engelska Wikipedia (läser hela den stora filen)
+python3 scripts/hamta_p1.py --verify --include-large --id r5
+
+# Kontrollera 1177 utan Chrome/nät; kräver också Poppler
+python3 scripts/hamta_1177.py --verify
+
+# Återskapa det lokala filregistret utan nät
+python3 scripts/hamta_p1.py --export-index</code></pre>
+<p>Ordinarie P1-kontroll hoppar över stora filer och tillval om respektive flagga saknas. Läs felrapporten, provöppna filen och jämför med reservkopian. En misslyckad kontroll är skäl att undersöka filen, inte att radera den enda kopian. Nya hämtningar kräver internet; nya 1177-utskrifter kräver dessutom Playwright och en fungerande Chrome/Chromium. Installationssteg finns i projektets <code>docs/1177.md</code>.</p>
+<p>Ta med hela biblioteksstrukturen i backupen, inklusive <code>.minerva.json</code>, <code>.source.json</code> och söktexter. En PDF utan kontrollunderlaget är fortfarande läsbar men räknas inte som tekniskt kontrollerad av skriptet.</p>
+
+<h2 id="aterstallning">Återställning och reservpaket</h2>
+<p>En kopia av innehållet räcker för att läsa filer på en annan dator. För att få tillbaka servern utan internet behövs även ett fungerande operativsystem, program och installationens inställningar.</p>
+<ol>
+<li><strong>Dokumentera när systemet fungerar.</strong> Fyll i <a href="systemkort-mall.md">systemkortet</a>: hårdvara, OS, adresser, portar, diskarnas UUID, monteringspunkter, tjänstenamn, konfigurationer och paketversioner. Förvara det ifyllda kortet privat.</li>
+<li><strong>Förbered ett startklart reservmedium.</strong> Ett installerat och provat microSD-kort eller en extra SSD med rätt OS, Kiwix och webbtjänst är mer användbart än enbart en OS-avbild. Prova det på just Pi 5. Pi 4 behöver ett eget verifierat prov.</li>
+<li><strong>Spara en oberoende innehållskopia.</strong> Kopiera katalogstrukturen och metadata, öppna PDF/ZIM från kopian och kontrollera mot tidigare registrerade kontrollsummor. exFAT kan vara lämpligt för läsbara filer mellan Mac och Pi; det är inte ett fullständigt Linux-system med tjänster, ägare och behörigheter.</li>
+<li><strong>Spara installationsunderlag.</strong> Behåll detta repo, kända fungerande konfigurationer, OS-avbild, Imager för Macen och nödvändiga program/paket med beroenden för rätt OS och arkitektur. En lista över paket är dokumentation, inte en offlineinstallation.</li>
+<li><strong>Vid fel: isolera originalet.</strong> Stäng av, lägg undan det felande mediet och starta det provade reservmediet. Anslut innehållskopian. Kontrollera montering, rättigheter och tjänsternas faktiska sökvägar mot systemkortet innan de startas. Skriv inte en ny OS-avbild över den enda innehållskopian.</li>
+<li><strong>Prova återställningen utan internet.</strong> Starta från kallt läge. Öppna en PDF och en Wikipediaartikel med bild från en telefon. Prova också med original-SSD:n frånkopplad. Anteckna datum och resultat och gör om provet efter större ändringar.</li>
+</ol>
+<p>Förvara den här HTML-filen separat på telefon och reserv-USB, och skriv ut delen ”Börja här” tillsammans med systemkortet. Den får inte bara finnas på servern som ska felsökas. Koppla ur backupen när den är kontrollerad och förvara den separat.</p>
+
+<h2 id="manualer">Tekniska originalmanualer att spara</h2>
+<p>Länkarna nedan kräver internet. Originalmanualerna är <strong>ännu inte hämtade av projektet</strong>. Spara relevanta sidor som PDF eller kompletta lokala webbsidor medan nätet fungerar. Notera utgivare, URL, datum och program-/modellversion och kontrollera filerna i flygplansläge. Följ originalens licensvillkor.</p>
+<table>
+<thead><tr><th>Prioritet</th><th>Manual och urval</th><th>Vad den ska hjälpa oss lösa</th></tr></thead>
+<tbody>
+<tr><td>P1</td><td><a href="https://www.raspberrypi.com/documentation/computers/raspberry-pi.html">Raspberry Pi: hårdvara</a>, <a href="https://www.raspberrypi.com/documentation/computers/configuration.html">konfiguration</a> och <a href="https://www.raspberrypi.com/documentation/computers/remote-access.html">lokal fjärråtkomst</a>. Välj Pi 5, ström, USB-start, bootdiagnostik, SSH och nätverk.</td><td>Startfel, saknad SSD, ström och kontakt med Pi:n.</td></tr>
+<tr><td>P1</td><td><a href="https://github.com/kiwix/kiwix-tools/blob/main/src/man/kiwix-serve.1">Kiwix Serve</a> för installerad version samt manualen till den webbserver vi väljer.</td><td>ZIM-filer, startkommando, port, katalog och loggar.</td></tr>
+<tr><td>P1</td><td>Installerade Linux-manualer: <code>man systemctl</code>, <code>man journalctl</code>, <code>man lsblk</code>, <code>man findmnt</code>, <code>man ip</code>, <code>man ss</code> och <code>man fstab</code>. Kontrollera att <code>man</code> och dessa sidor finns före offlineprovet.</td><td>Tjänster, loggar, diskar, monteringar och nät. Lokala sidor matchar den installerade versionen. Onlinekällor: <a href="https://www.freedesktop.org/software/systemd/man/latest/systemctl.html">systemctl</a> och <a href="https://www.freedesktop.org/software/systemd/man/latest/journalctl.html">journalctl</a>.</td></tr>
+<tr><td>P1</td><td>Exakt routermodell, SSD-modell, nätaggregat och eventuell UPS. Spara tillverkarens manualer och egna testade kabel-/strömuppgifter.</td><td>Återfå lokalt nät, förstå strömbudget och byta rätt del. Modellnamn måste fastställas först.</td></tr>
+<tr><td>P2</td><td>Husets värmesystem, radio och annan utrustning: <a href="https://www.ivt.se/support/manualer/">IVT:s modellbundna manualer</a> och respektive tillverkare.</td><td>Praktisk felsökning i hemmet. Läs modellens felkoder och gränsen mellan eget underhåll och service.</td></tr>
+</tbody></table>
+<p>Prioritera rätt manual för våra egna komponenter före ett stort allmänt teknikarkiv. Den här snabbguiden är egen projektdokumentation; den ersätter inte tillverkarnas modellbundna anvisningar.</p>
+</body>
+</html>

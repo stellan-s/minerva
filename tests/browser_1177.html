@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="sv">
+<meta charset="utf-8">
+<title>Minerva: test av 1177-avgränsning</title>
+<style>
+  .fixture-print .c-share, .fixture-print .anchor-nav,
+  .fixture-print .c-section { display: none; }
+  #results { white-space: pre-wrap; }
+</style>
+<main>
+  <div class="article-main-content__inner">
+    <header class="c-articleheader">
+      <h1>Minerva test article</h1>
+      <p class="preamble">An introduction which must be preserved in the saved document.</p>
+    </header>
+    <section class="c-chapter">
+      <h2>Example section</h2>
+      <p id="important">This paragraph belongs to the original article and must never be treated as a navigation control.</p>
+      <ul><li>An original list item remains part of the article.</li></ul>
+      <details><summary>More original text</summary><p>An expanded section belongs to the original article too.</p></details>
+      <figure>
+        <img alt="Original illustration" width="20" height="20"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Crect width='20' height='20' fill='blue'/%3E%3C/svg%3E">
+        <figcaption>An original illustration caption.</figcaption>
+      </figure>
+      <svg width="20" height="20"><rect width="20" height="20" fill="green"/></svg>
+    </section>
+    <div class="c-share">
+      <h2>TIPSA &amp; DELA ARTIKELN</h2>
+      <ul><li><button>Dela via mejl</button></li><li>Kopiera länk</li></ul>
+      <svg width="20" height="20"><circle r="5" cx="10" cy="10"/></svg>
+      <img alt="Not an article image" src="data:image/png;base64,invalid">
+    </div>
+    <footer class="c-articlefooter">
+      <div class="c-articlefooter__content"><span>Senast uppdaterad:</span><span>2027-01-02</span></div>
+      <div class="c-articlefooter__content"><span>Granskare:</span><span>Example reviewer</span></div>
+    </footer>
+    <nav class="anchor-nav">
+      <h2>Hitta på sidan</h2><ul><li><a href="#important">Example section</a></li></ul>
+      <button aria-expanded="false" aria-controls="navigation-panel">Navigation</button>
+      <div id="navigation-panel" hidden>Navigation only</div>
+    </nav>
+  </div>
+  <section class="c-section"><h2>Related article</h2><p>Unrelated recommendation outside the article.</p></section>
+</main>
+<pre id="results">Kör testet…</pre>
+<script type="module">
+  const results = document.querySelector('#results');
+  const assert = (condition, message) => { if (!condition) throw new Error(message); };
+  try {
+    const response = await fetch('../scripts/print_1177.js');
+    assert(response.ok, 'DOM-hjälpen kunde inte läsas');
+    const helper = (0, eval)(await response.text());
+    helper({operation: 'expand'});
+    helper({operation: 'prepare'});
+    await Promise.all([...document.images].map(img => img.decode().catch(() => {})));
+    const screen = helper({operation: 'snapshot'});
+    assert(screen.language === 'sv' && screen.article_layout, 'Språk eller artikellayout saknas');
+    assert(screen.closed_sections === 0, 'Navigation räknas som ett stängt artikelavsnitt');
+    for (const text of ['An introduction', 'original article', 'original list item',
+      'expanded section', 'illustration caption', 'Example reviewer', '2027-01-02']) {
+      assert(screen.blocks.some(b => b.text.includes(text)), 'Originalinnehåll saknas: ' + text);
+    }
+    for (const text of ['TIPSA', 'Dela via mejl', 'Kopiera länk', 'Hitta på sidan', 'Related article']) {
+      assert(!screen.text.includes(text), 'Sidverktyg kom med: ' + text);
+    }
+    assert(screen.images.length === 1 && screen.images[0].loaded, 'Fel bildurval');
+    assert(screen.inline_vectors === 1, 'Delningsikonen räknas som artikelillustration');
+    document.body.classList.add('fixture-print');
+    const printed = helper({operation: 'snapshot'});
+    assert(JSON.stringify(screen.blocks) === JSON.stringify(printed.blocks), 'Printläge ändrade texturvalet');
+    assert(JSON.stringify(screen.images) === JSON.stringify(printed.images), 'Printläge ändrade bildurvalet');
+    document.querySelector('#important').style.display = 'none';
+    const damaged = helper({operation: 'snapshot'});
+    assert(damaged.blocks.length < screen.blocks.length, 'Förlorad artikeltext upptäcks inte');
+    assert(!damaged.text.includes('This paragraph'), 'Dold artikeltext räknas som utskriven');
+    helper({operation: 'stamp', source: 'https://www.1177.se/example/', timestamp: '2027-01-02'});
+    assert(!helper({operation: 'snapshot'}).text.includes('Utskrift av originalartikeln'),
+      'Minervas egen källnotis blandades in i originaltexten');
+    results.textContent = 'PASS: originaltext, metadata, bilder, navigation, delning, relaterade artiklar, printläge och textförlust.';
+    document.title = 'PASS: 1177 DOM-test';
+  } catch (error) {
+    results.textContent = 'FAIL: ' + error.message;
+    document.title = 'FAIL: 1177 DOM-test';
+  }
+</script>
+</html>

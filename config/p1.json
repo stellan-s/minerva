@@ -1,0 +1,1322 @@
+{
+  "schema_version": 1,
+  "catalog_date": "2027-01-01",
+  "description": "P1 från Minervas checklista. Direktfiler samt ärlig arbetslista för appar, utskrifter, beställningar och egna dokument. P2/P3 och företagsbroschyren ingår inte.",
+  "licenses": {
+    "wikimedia": {
+      "name": "CC-BY-SA-4.0 för huvuddelen av texten; media och annat importerat innehåll kan ha egna villkor",
+      "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "attribution": "Wikipedia/Wiktionary-bidragsgivare. Behåll artikelhistorik, källänkar och varje medias licensuppgift.",
+      "status": "verified"
+    },
+    "appropedia": {
+      "name": "CC-BY-SA-4.0 som huvudregel; undantag kan förekomma",
+      "url": "https://www.appropedia.org/Appropedia:Licensing",
+      "attribution": "Appropedias författare; behåll artikelkällor och licensnotiser.",
+      "status": "verified"
+    },
+    "hlr": {
+      "name": "Upphovsrätt; A4-handlingsplaner får hämtas, ingen allmän rätt till vidare spridning",
+      "url": "https://www.hlr.nu/wp-content/uploads/2021/01/Upphovsratt-HLR-radet-201214.pdf",
+      "attribution": "Svenska rådet för hjärt-lungräddning. Behåll originalet oförändrat.",
+      "status": "verified"
+    },
+    "myndighet": {
+      "name": "Utgivarens egna villkor; ingen generell öppen licens bekräftad för denna fil",
+      "url": null,
+      "attribution": "Behåll originalets utgivare, titel, datum, illustrationer och rättighetsnotiser. Kontrollera tillstånd före vidare spridning.",
+      "status": "needs-review"
+    },
+    "mcf": {
+      "name": "Utgivarens egna villkor; ingen generell öppen licens bekräftad för broschyrerna",
+      "url": "https://www.mcf.se/sv/rad-till-privatpersoner/broschyren-om-krisen-eller-kriget-kommer/ladda-ner-broschyren-om-krisen-eller-kriget-kommer/",
+      "attribution": "Myndigheten för civilt försvar; behåll originalets rättighetsnotiser.",
+      "status": "needs-review"
+    },
+    "osm": {
+      "name": "ODbL-1.0",
+      "url": "https://www.geofabrik.de/data/download.html",
+      "attribution": "© OpenStreetMap contributors; https://www.openstreetmap.org/copyright",
+      "status": "verified"
+    },
+    "nv": {
+      "name": "CC0-1.0 för geodata",
+      "url": "https://geodata.naturvardsverket.se/nedladdning/friluftsliv/Leder_och_friluftsanordningar_beskrivning_av_oppna_data.pdf",
+      "attribution": "Naturvårdsverket, Leder och friluftsanordningar. Källangivelse önskas.",
+      "status": "verified"
+    },
+    "nv-doc": {
+      "name": "Dokumentation; dataproduktens CC0 innebär inte automatiskt att PDF-layout och illustrationer omfattas",
+      "url": "https://geodata.naturvardsverket.se/nedladdning/friluftsliv/Leder_och_friluftsanordningar_beskrivning_av_oppna_data.pdf",
+      "attribution": "Naturvårdsverket. Behåll dokumentationen tillsammans med datalagren.",
+      "status": "needs-review"
+    },
+    "1177": {
+      "name": "Upphovsrätt; använd webbplatsens utskriftsfunktion, ingen öppen återpubliceringslicens",
+      "url": "https://www.1177.se/Stockholm/om-1177/1177.se/om-1177.se/",
+      "attribution": "1177 och angiven författare/redaktion. Bilder har egna rättigheter.",
+      "status": "verified"
+    },
+    "lantmateriet": {
+      "name": "CC0-1.0 för produkter som uttryckligen är öppna data; kontrollera vald produkt",
+      "url": "https://www.lantmateriet.se/sv/geodata/vara-produkter/avgiftsfria-produkter/oppna-data/",
+      "attribution": "Lantmäteriet; kontrollera produktvillkor och behåll metadata.",
+      "status": "verified"
+    },
+    "egen": {
+      "name": "Egna uppgifter/manualer, rättigheter bedöms per dokument",
+      "url": null,
+      "attribution": "Håll personuppgifter utanför delbara kataloger och Git.",
+      "status": "needs-review"
+    }
+  },
+  "files": [
+    {
+      "id": "r5",
+      "task": "r5",
+      "title": "Engelska Wikipedia med bilder · 130 GB",
+      "group": "kunskap",
+      "path": "kunskap/wikipedia_en_all_maxi_2026-12.zim",
+      "kind": "zim",
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-12.zim",
+      "source_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-12.zim",
+      "publisher": "Wikipedia-bidragsgivare / Kiwix",
+      "language": "en",
+      "license": "wikimedia",
+      "estimated_bytes": 130000000000,
+      "large": true,
+      "optional": false,
+      "checksum_url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-12.zim.sha256"
+    },
+    {
+      "id": "r6",
+      "task": "r6",
+      "title": "Svenska Wiktionary · 554 MB",
+      "group": "kunskap",
+      "path": "kunskap/wiktionary_sv_all_nopic_2026-12.zim",
+      "kind": "zim",
+      "url": "https://download.kiwix.org/zim/wiktionary/wiktionary_sv_all_nopic_2026-12.zim",
+      "source_url": "https://download.kiwix.org/zim/wiktionary/wiktionary_sv_all_nopic_2026-12.zim",
+      "publisher": "Wiktionary-bidragsgivare / Kiwix",
+      "language": "sv",
+      "license": "wikimedia",
+      "estimated_bytes": 554000000,
+      "large": false,
+      "optional": false,
+      "checksum_url": "https://download.kiwix.org/zim/wiktionary/wiktionary_sv_all_nopic_2026-12.zim.sha256"
+    },
+    {
+      "id": "r7",
+      "task": "r7",
+      "title": "Appropedia · 582 MB",
+      "group": "kunskap",
+      "path": "kunskap/appropedia_en_all_maxi_2026-02.zim",
+      "kind": "zim",
+      "url": "https://download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim",
+      "source_url": "https://download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim",
+      "publisher": "Appropedia / Kiwix",
+      "language": "en",
+      "license": "appropedia",
+      "estimated_bytes": 582000000,
+      "large": false,
+      "optional": false,
+      "checksum_url": "https://download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim.sha256"
+    },
+    {
+      "id": "r9",
+      "task": "r9",
+      "title": "Vuxen-HLR",
+      "group": "vard",
+      "path": "vard/vuxen-hlr.pdf",
+      "kind": "pdf",
+      "url": "https://www.hlr.nu/wp-content/uploads/2026/05/Vuxen-HLR-samhallet.pdf",
+      "source_url": "https://www.hlr.nu/wp-content/uploads/2026/05/Vuxen-HLR-samhallet.pdf",
+      "publisher": "Svenska HLR-rådet",
+      "language": "sv",
+      "license": "hlr",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r10",
+      "task": "r10",
+      "title": "Barn-HLR",
+      "group": "vard",
+      "path": "vard/barn-hlr.pdf",
+      "kind": "pdf",
+      "url": "https://www.hlr.nu/wp-content/uploads/2026/05/Barn-HLR-samhallet.pdf",
+      "source_url": "https://www.hlr.nu/wp-content/uploads/2026/05/Barn-HLR-samhallet.pdf",
+      "publisher": "Svenska HLR-rådet",
+      "language": "sv",
+      "license": "hlr",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r11",
+      "task": "r11",
+      "title": "Luftvägsstopp",
+      "group": "vard",
+      "path": "vard/luftvagsstopp.pdf",
+      "kind": "pdf",
+      "url": "https://www.hlr.nu/wp-content/uploads/2026/05/Handlingsplan-Luftvagsstopp.pdf",
+      "source_url": "https://www.hlr.nu/wp-content/uploads/2026/05/Handlingsplan-Luftvagsstopp.pdf",
+      "publisher": "Svenska HLR-rådet",
+      "language": "sv",
+      "license": "hlr",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r13",
+      "task": "r13",
+      "title": "Förgiftningar hos små barn, svensk BVC-broschyr",
+      "group": "vard",
+      "path": "vard/forgiftningar-barn.pdf",
+      "kind": "pdf",
+      "url": "https://giftinformation.se/globalassets/publikationer/bvc/bvc-svenska.pdf",
+      "source_url": "https://giftinformation.se/globalassets/publikationer/bvc/bvc-svenska.pdf",
+      "publisher": "Giftinformationscentralen",
+      "language": "sv",
+      "license": "myndighet",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r14",
+      "task": "r14",
+      "title": "Att ringa 112 och andra viktiga nummer. Övningsmaterial för familjen",
+      "group": "vard",
+      "path": "vard/112-viktiga-nummer.pdf",
+      "kind": "pdf",
+      "url": "https://www.sosalarm.se/globalassets/bilder/112-och-andra-viktiga-nummer/kunskapsbank/sfi/skolmaterial_faktablad.pdf",
+      "source_url": "https://www.sosalarm.se/globalassets/bilder/112-och-andra-viktiga-nummer/kunskapsbank/sfi/skolmaterial_faktablad.pdf",
+      "publisher": "SOS Alarm",
+      "language": "sv",
+      "license": "myndighet",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r15",
+      "task": "r15",
+      "title": "Egen beredskap vid långvarig receptbelagd behandling",
+      "group": "vard",
+      "path": "vard/medicin-for-en-manad.pdf",
+      "kind": "pdf",
+      "url": "https://www.socialstyrelsen.se/globalassets/sharepoint-dokument/dokument-webb/ovrigt/medicin-for-en-manad-faktablad.pdf",
+      "source_url": "https://www.socialstyrelsen.se/globalassets/sharepoint-dokument/dokument-webb/ovrigt/medicin-for-en-manad-faktablad.pdf",
+      "publisher": "Socialstyrelsen",
+      "language": "sv",
+      "license": "myndighet",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r16",
+      "task": "r16",
+      "title": "När dricksvattnet måste kokas. Faktablad vid kokningsrekommendation",
+      "group": "vard",
+      "path": "vard/kokning-dricksvatten.pdf",
+      "kind": "pdf",
+      "url": "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/faktablad/faktablad-kokning-av-dricksvatten.pdf",
+      "source_url": "https://www.livsmedelsverket.se/globalassets/publikationsdatabas/faktablad/faktablad-kokning-av-dricksvatten.pdf",
+      "publisher": "Livsmedelsverket",
+      "language": "sv",
+      "license": "myndighet",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r17",
+      "task": "r17",
+      "title": "Så tvättar du händerna",
+      "group": "vard",
+      "path": "vard/handtvatt.pdf",
+      "kind": "pdf",
+      "url": "https://www.folkhalsomyndigheten.se/contentassets/f1d77b68013e4cd7bc809a3ef343ee6d/sa-tvattar-du-handerna.pdf",
+      "source_url": "https://www.folkhalsomyndigheten.se/contentassets/f1d77b68013e4cd7bc809a3ef343ee6d/sa-tvattar-du-handerna.pdf",
+      "publisher": "Folkhälsomyndigheten",
+      "language": "sv",
+      "license": "myndighet",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r18",
+      "task": "r18",
+      "title": "Smitta i förskolan för vårdnadshavare",
+      "group": "vard",
+      "path": "vard/smitta-forskolan.pdf",
+      "kind": "pdf",
+      "url": "https://www.folkhalsomyndigheten.se/contentassets/defdb794a7b4411ea0932855df377453/smitta-forskolan-information-vardnadshavare.pdf",
+      "source_url": "https://www.folkhalsomyndigheten.se/contentassets/defdb794a7b4411ea0932855df377453/smitta-forskolan-information-vardnadshavare.pdf",
+      "publisher": "Folkhälsomyndigheten",
+      "language": "sv",
+      "license": "myndighet",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r19",
+      "task": "r19",
+      "title": "Råd vid värmeböljor för dig och dina anhöriga",
+      "group": "vard",
+      "path": "vard/varmeboljor.pdf",
+      "kind": "pdf",
+      "url": "https://www.folkhalsomyndigheten.se/contentassets/f763de7c94d74a2882285e94d094ff17/rad-vid-varmeboljor-till-dig-dina-vanner-och-anhoriga.pdf",
+      "source_url": "https://www.folkhalsomyndigheten.se/contentassets/f763de7c94d74a2882285e94d094ff17/rad-vid-varmeboljor-till-dig-dina-vanner-och-anhoriga.pdf",
+      "publisher": "Folkhälsomyndigheten",
+      "language": "sv",
+      "license": "myndighet",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r12",
+      "task": "r12",
+      "title": "Om krisen eller kriget kommer · svenska",
+      "group": "beredskap",
+      "path": "beredskap/om-krisen-eller-kriget-kommer-sv.pdf",
+      "kind": "pdf",
+      "url": "https://rib.msb.se/filer/pdf/31582.pdf",
+      "source_url": "https://rib.msb.se/filer/pdf/31582.pdf",
+      "publisher": "Myndigheten för civilt försvar",
+      "language": "sv",
+      "license": "mcf",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r93",
+      "task": "r93",
+      "title": "Om krisen eller kriget kommer · lätt svenska",
+      "group": "beredskap",
+      "path": "beredskap/om-krisen-eller-kriget-kommer-latt-sv.pdf",
+      "kind": "pdf",
+      "url": "https://rib.msb.se/filer/pdf/31524.pdf",
+      "source_url": "https://rib.msb.se/filer/pdf/31524.pdf",
+      "publisher": "Myndigheten för civilt försvar",
+      "language": "sv",
+      "license": "mcf",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": true
+    },
+    {
+      "id": "r94",
+      "task": "r94",
+      "title": "In case of crisis or war · engelska",
+      "group": "beredskap",
+      "path": "beredskap/in-case-of-crisis-or-war-en.pdf",
+      "kind": "pdf",
+      "url": "https://rib.msb.se/filer/pdf/31523.pdf",
+      "source_url": "https://rib.msb.se/filer/pdf/31523.pdf",
+      "publisher": "Myndigheten för civilt försvar",
+      "language": "en",
+      "license": "mcf",
+      "estimated_bytes": 10000000,
+      "large": false,
+      "optional": true
+    },
+    {
+      "id": "r77",
+      "task": "r77",
+      "title": "Sverige från OpenStreetMap · 1,125 GB",
+      "group": "kartor",
+      "path": "kartor/sweden-latest.osm.pbf",
+      "kind": "pbf",
+      "url": "https://download.geofabrik.de/europe/sweden-latest.osm.pbf",
+      "source_url": "https://download.geofabrik.de/europe/sweden-latest.osm.pbf",
+      "publisher": "OpenStreetMap-bidragsgivare / Geofabrik",
+      "language": "sv",
+      "license": "osm",
+      "estimated_bytes": 1500000000,
+      "large": true,
+      "optional": false
+    },
+    {
+      "id": "r78",
+      "task": "r78",
+      "title": "Skyddsrum",
+      "group": "kartor",
+      "path": "kartor/Skyddsrum.zip",
+      "kind": "zip",
+      "url": "https://inspire.mcf.se/nedladdning/filer/shape/Skyddsrum.zip",
+      "source_url": "https://inspire.mcf.se/nedladdning/filer/shape/Skyddsrum.zip",
+      "publisher": "Myndigheten för civilt försvar",
+      "language": "sv",
+      "license": "myndighet",
+      "estimated_bytes": 4000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r79",
+      "task": "r79",
+      "title": "Leder",
+      "group": "kartor",
+      "path": "kartor/Leder.geojson",
+      "kind": "geojson",
+      "url": "https://geodata.naturvardsverket.se/nedladdning/friluftsliv/Leder.geojson",
+      "source_url": "https://geodata.naturvardsverket.se/nedladdning/friluftsliv/Leder.geojson",
+      "publisher": "Naturvårdsverket",
+      "language": "sv",
+      "license": "nv",
+      "estimated_bytes": 53000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r80",
+      "task": "r80",
+      "title": "Statliga leder",
+      "group": "kartor",
+      "path": "kartor/Statliga_Leder.geojson",
+      "kind": "geojson",
+      "url": "https://geodata.naturvardsverket.se/nedladdning/friluftsliv/Statliga_Leder.geojson",
+      "source_url": "https://geodata.naturvardsverket.se/nedladdning/friluftsliv/Statliga_Leder.geojson",
+      "publisher": "Naturvårdsverket",
+      "language": "sv",
+      "license": "nv",
+      "estimated_bytes": 22000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "r81",
+      "task": "r81",
+      "title": "Friluftsanordningar",
+      "group": "kartor",
+      "path": "kartor/Anordningar.geojson",
+      "kind": "geojson",
+      "url": "https://geodata.naturvardsverket.se/nedladdning/friluftsliv/Anordningar.geojson",
+      "source_url": "https://geodata.naturvardsverket.se/nedladdning/friluftsliv/Anordningar.geojson",
+      "publisher": "Naturvårdsverket",
+      "language": "sv",
+      "license": "nv",
+      "estimated_bytes": 14000000,
+      "large": false,
+      "optional": false
+    },
+    {
+      "id": "nv-dokumentation",
+      "task": "r79",
+      "title": "Leder och friluftsanordningar – beskrivning av öppna data",
+      "group": "kartor",
+      "path": "kartor/naturvardsverket-databeskrivning.pdf",
+      "kind": "pdf",
+      "url": "https://geodata.naturvardsverket.se/nedladdning/friluftsliv/Leder_och_friluftsanordningar_beskrivning_av_oppna_data.pdf",
+      "source_url": "https://geodata.naturvardsverket.se/nedladdning/friluftsliv/Leder_och_friluftsanordningar_beskrivning_av_oppna_data.pdf",
+      "publisher": "Naturvårdsverket",
+      "language": "sv",
+      "license": "nv-doc",
+      "estimated_bytes": 300000,
+      "large": false,
+      "optional": false
+    }
+  ],
+  "manual": [
+    {
+      "id": "r1",
+      "task": "r1",
+      "title": "Förbered Raspberry Pi OS Lite 64-bit",
+      "group": "system",
+      "urls": [
+        "https://www.raspberrypi.com/software/",
+        "https://www.raspberrypi.com/software/operating-systems/",
+        "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html"
+      ],
+      "license": "myndighet",
+      "instruction": "Hämta Imager och en kompatibel systemavbild. Behåll kopior på Macen. Välj rätt målenhet innan du skriver avbilden."
+    },
+    {
+      "id": "r2",
+      "task": "r2",
+      "title": "Läs kunskapsarkiven",
+      "group": "system",
+      "urls": [
+        "https://github.com/kiwix/kiwix-tools",
+        "https://download.kiwix.org/release/kiwix-tools/",
+        "https://apps.apple.com/se/app/kiwix/id997079563"
+      ],
+      "license": "myndighet",
+      "instruction": "Förbered Kiwix Serve för ARM64 på Pi 5 och en fristående läsare på Mac. Spara även installationsfilerna."
+    },
+    {
+      "id": "r3",
+      "task": "r3",
+      "title": "Gör filerna åtkomliga i hemnätet",
+      "group": "system",
+      "urls": [
+        "https://github.com/caddyserver/caddy",
+        "https://github.com/kiwix/kiwix-tools/blob/main/docs/kiwix-serve.rst"
+      ],
+      "license": "myndighet",
+      "instruction": "Ge Pi 5 en fast lokal adress i routern. Dela bara den gemensamma mappen, exempelvis med Caddy. Spara adressen på papper och i telefonerna. Testa utan internet."
+    },
+    {
+      "id": "r4",
+      "task": "r4",
+      "title": "Skapa en oberoende kopia",
+      "group": "system",
+      "urls": [],
+      "license": "myndighet",
+      "instruction": "Kopiera läsbara filer, appar där det går och en återställningsguide till USB. Använd ett format som klarar stora filer och både Mac och Pi, exempelvis exFAT för filkopian. Håll känsliga uppgifter separat. Spara docs/teknik.html på telefon och USB. Fyll i systemkortet privat och prova ett startklart reservmedium utan internet och utan originaldisken."
+    },
+    {
+      "id": "r95",
+      "task": "r95",
+      "title": "Prova broschyrerna utan internet, wifi och Pi",
+      "group": "beredskap",
+      "urls": [],
+      "license": "myndighet",
+      "instruction": "Öppna sparade PDF-filer på varje telefon i flygplansläge. Prova sökning och bokmärken. Kopiera också till reserv-USB och skriv ut svenska huvudversionen. Bocka av först när filerna kan läsas helt utan nät."
+    },
+    {
+      "id": "r8",
+      "task": "r8",
+      "title": "Tekniska manualer för Minerva och hemmet",
+      "group": "kunskap",
+      "urls": [
+        "https://www.ivt.se/support/manualer/",
+        "https://browse.library.kiwix.org/",
+        "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html",
+        "https://www.raspberrypi.com/documentation/computers/remote-access.html",
+        "https://github.com/kiwix/kiwix-tools/blob/main/src/man/kiwix-serve.1"
+      ],
+      "license": "egen",
+      "instruction": "Spara docs/teknik.html och ett privat ifyllt systemkort på telefon, USB och papper. Spara modell- och versionsrätt dokumentation för Raspberry Pi, Linux, Kiwix, vald webbserver, router och SSD samt husets uppvärmning, bil och radio. Externa originalmanualer måste hämtas och offlineprovas separat."
+    },
+    {
+      "id": "r20",
+      "task": "r20",
+      "title": "Första hjälpen på varje mobil",
+      "group": "vard",
+      "urls": [
+        "https://www.rodakorset.se/forsta-hjalpen/mer-om-forsta-hjalpen/forsta-hjalpen-app/",
+        "https://www.hlr.nu/media/"
+      ],
+      "license": "myndighet",
+      "instruction": "Hämta innehållet och prova nödläget i flygplansläge."
+    },
+    {
+      "id": "r21",
+      "task": "r21",
+      "title": "Viktiga nummer och reservråd vid teleavbrott",
+      "group": "vard",
+      "urls": [
+        "https://www.krisinformation.se/din-beredskap/skydd-och-hjalp/viktiga-telefonnummer/",
+        "https://giftinformation.se/sv/om-oss/kontakta-oss",
+        "https://www.krisinformation.se/din-beredskap/kommunikation/om-internet-och-telefoni-gar-ner/"
+      ],
+      "license": "myndighet",
+      "instruction": "Spara på papper och telefon. Pi:n kan visa instruktioner men förmedlar inga larmsamtal."
+    },
+    {
+      "id": "r22",
+      "task": "r22",
+      "title": "Läkemedel och allergier",
+      "group": "vard",
+      "urls": [
+        "https://www.lakemedelsverket.se/sv/behandling-och-forskrivning/kopa-anvanda-och-hantera/anvanda-medicin/bipacksedeln",
+        "https://www.lakemedelsverket.se/sv/sok-lakemedelsfakta/"
+      ],
+      "license": "egen",
+      "instruction": "Spara bipacksedlar för rätt styrka och beredningsform. Håll aktuella ordinationer, allergier och vårdplaner i ett separat skyddat arkiv med egen säkerhetskopia."
+    },
+    {
+      "id": "r23",
+      "task": "r23",
+      "title": "Vård i din region · Exempel för Stockholm",
+      "group": "vard",
+      "urls": [
+        "https://www.1177.se/stockholm/sa-fungerar-varden/att-valja-vardmottagning/sok-vard-pa-ratt-mottagning/",
+        "https://www.1177.se/Stockholm/sa-fungerar-varden/varden-i-stockholms-lan/brattom-men-inte-livshotande/narakuterna/"
+      ],
+      "license": "1177",
+      "instruction": "Skriv ut kontaktkort och adresser till vårdcentral, närakut, barnakut och vuxenakut. Markera när uppgifterna senast kontrollerades."
+    },
+    {
+      "id": "r24",
+      "task": "r24",
+      "title": "Hjärt-lungräddning",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/hjart-lungraddning-hlr/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r24.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r25",
+      "task": "r25",
+      "title": "Hjärt-lungräddning på barn",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/hjart-lungraddning-hlr-pa-barn/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r25.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r26",
+      "task": "r26",
+      "title": "Om någon sätter i halsen",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/nar-nagon-satter-i-halsen/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r26.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r27",
+      "task": "r27",
+      "title": "Stoppa en blödning",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/stoppa-blodning/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r27.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r28",
+      "task": "r28",
+      "title": "Chock",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/chock/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r28.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r29",
+      "task": "r29",
+      "title": "Allergisk chock – anafylaxi",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/allergisk-chock--anafylaxi/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r29.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r30",
+      "task": "r30",
+      "title": "Hjärtinfarkt",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/Stockholm/sjukdomar--besvar/hjarta-och-blodkarl/hjartbesvar-och-hjartfel/hjartinfarkt/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r30.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r31",
+      "task": "r31",
+      "title": "Stroke",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/Stockholm/sjukdomar--besvar/hjarna-och-nerver/stroke-och-blodkarl-i-hjarnan/stroke"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r31.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r32",
+      "task": "r32",
+      "title": "Drunkningsolyckor",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/drunkningsolyckor/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r32.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r33",
+      "task": "r33",
+      "title": "Elolyckor",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/elolyckor/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r33.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r34",
+      "task": "r34",
+      "title": "Förgiftning",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/forgiftning/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r34.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r35",
+      "task": "r35",
+      "title": "Inandning av skadlig gas",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/inandning-av-farlig-gas/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r35.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r36",
+      "task": "r36",
+      "title": "Feber hos barn",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/infektioner/feber/feber-hos-barn"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r36.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r37",
+      "task": "r37",
+      "title": "Magsjuka hos små barn",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/Stockholm/barn--gravid/vanliga-besvar-och-sjukdomar-hos-barn/vanliga-sjukdomar-och-besvar-hos-barn-0-1-ar/magsjuka-hos-sma-barn/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r37.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r38",
+      "task": "r38",
+      "title": "Vätskebrist och uttorkning hos barn",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/Stockholm/sjukdomar--besvar/mage-och-tarm/magsjuka-och-krakningar/vatskebrist-och-uttorkning-hos-barn/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r38.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r39",
+      "task": "r39",
+      "title": "När barn slår i huvudet",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/skador-pa-huvud-och-ogon/nar-barn-slar-i-huvudet/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r39.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r40",
+      "task": "r40",
+      "title": "När barn har svårt att andas",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/lungor-och-luftvagar/andningssvarigheter-och-andningsuppehall/nar-barn-har-svart-att-andas/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r40.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r41",
+      "task": "r41",
+      "title": "Feberkramper hos barn",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/hjarna-och-nerver/yrsel-svimning-och-kramper/feberkramper-hos-barn/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r41.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r42",
+      "task": "r42",
+      "title": "Krupp",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/barn--gravid/vanliga-besvar-och-sjukdomar-hos-barn/vanliga-sjukdomar-och-besvar-hos-barn--aldre-an-1-ar/krupp/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r42.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r43",
+      "task": "r43",
+      "title": "Astma hos barn",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/lungor-och-luftvagar/andningssvarigheter-och-andningsuppehall/astma-hos-barn/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r43.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r44",
+      "task": "r44",
+      "title": "Ont i magen hos barn",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/mage-och-tarm/magsack-och-matstrupe/ont-i-magen-hos-barn/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r44.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r45",
+      "task": "r45",
+      "title": "Brännskador",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/stockholm/olyckor--skador/brannskador-och-koldskador/brannskador/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r45.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r46",
+      "task": "r46",
+      "title": "Köldskador",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/Stockholm/olyckor--skador/brannskador-och-koldskador/koldskador/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r46.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r47",
+      "task": "r47",
+      "title": "Behandling av små sår",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/Stockholm/olyckor--skador/sar-och-blamarken/behandling-av-sma-sar/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r47.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r48",
+      "task": "r48",
+      "title": "Värmeslag",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/varmeslag/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r48.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r49",
+      "task": "r49",
+      "title": "Hjärnskakning",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/skador-pa-huvud-och-ogon/hjarnskakning/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r49.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r50",
+      "task": "r50",
+      "title": "Skräp eller frätande ämne i ögat",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/skador-pa-huvud-och-ogon/skrap-eller-fratande-amne-i-ogat/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r50.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r51",
+      "task": "r51",
+      "title": "Näsblod",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/oron-nasa-och-hals/nasa-och-luktsinne/nasblod/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r51.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r52",
+      "task": "r52",
+      "title": "Behandling av stora sår",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/sar-och-blamarken/behandling-av-stora-sar/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r52.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r53",
+      "task": "r53",
+      "title": "Skador på fotleden",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/skador-pa-hander-och-fotter/skador-pa-fotleden/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r53.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r54",
+      "task": "r54",
+      "title": "Benbrott i handled och underarm",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/skador-pa-hander-och-fotter/benbrott-i-handled-och-underarm/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r54.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r55",
+      "task": "r55",
+      "title": "Brutet underben",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/skador-pa-armar-och-ben/brutet-underben/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r55.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r56",
+      "task": "r56",
+      "title": "Fästingbett",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sv-se-x-ll/olyckor--skador/bett-stick-och-vaxter/fastingbett/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r56.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r57",
+      "task": "r57",
+      "title": "Huggormsbett",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/bett-stick-och-vaxter/huggormsbett/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r57.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r58",
+      "task": "r58",
+      "title": "Getingstick, bistick och humlestick",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/bett-stick-och-vaxter/getingstick-och-bistick/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r58.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r59",
+      "task": "r59",
+      "title": "Hundbett och kattbett",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/bett-stick-och-vaxter/hund--och-kattbett/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r59.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r60",
+      "task": "r60",
+      "title": "Stelkramp",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/infektioner/ovanliga-infektioner/stelkramp/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r60.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r61",
+      "task": "r61",
+      "title": "Vätskebrist och uttorkning",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/mage-och-tarm/magsjuka-och-krakningar/uttorkning/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r61.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r62",
+      "task": "r62",
+      "title": "Sepsis - blodförgiftning",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/infektioner/feber/sepsis---blodforgiftning/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r62.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r63",
+      "task": "r63",
+      "title": "Epilepsi",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/hjarna-och-nerver/yrsel-svimning-och-kramper/epilepsi/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r63.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r64",
+      "task": "r64",
+      "title": "Insulinkänning vid diabetes",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/diabetes/insulinkanning/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r64.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r65",
+      "task": "r65",
+      "title": "Astma",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/lungor-och-luftvagar/andningssvarigheter-och-andningsuppehall/astma/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r65.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r66",
+      "task": "r66",
+      "title": "Lunginflammation",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/lungor-och-luftvagar/inflammation-och-infektion-ilungor-och-luftror/lunginflammation/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r66.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r67",
+      "task": "r67",
+      "title": "Influensa",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sv-se-x-ll/sjukdomar--besvar/infektioner/forkylning-och-influensa/influensa/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r67.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r68",
+      "task": "r68",
+      "title": "Magsjuka – diarré och kräkningar",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/mage-och-tarm/magsjuka-och-krakningar/magsjuka--diarre-och-krakningar/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r68.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r69",
+      "task": "r69",
+      "title": "Vätskeersättning",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/barn--gravid/att-ta-hand-om-barn/praktiska-rad-med-sjuka-barn/vatskeersattning/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r69.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r70",
+      "task": "r70",
+      "title": "Ont i magen hos vuxna",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/mage-och-tarm/magsack-och-matstrupe/ont-i-magen-hos-vuxna/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r70.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r71",
+      "task": "r71",
+      "title": "Tandvärk",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/mun-och-tander/tander/tandvark/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r71.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r72",
+      "task": "r72",
+      "title": "Psykisk livräddning - Så kan du hjälpa någon som mår dåligt",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/olyckor--skador/akuta-rad---forsta-hjalpen/psykisk-livraddning---sa-kan-du-hjalpa-nagon-som-mar-daligt/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r72.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r73",
+      "task": "r73",
+      "title": "Ångest",
+      "group": "1177",
+      "urls": [
+        "https://www.1177.se/sjukdomar--besvar/psykiska-sjukdomar-och-besvar/angest/angest--starka-kanslor-av-oro/"
+      ],
+      "license": "1177",
+      "instruction": "Kör hamta_1177.py --download för automatisk webbläsarutskrift med text- och bildkontroll. Öppna PDF och förhandsvisning för visuell granskning. Vid blockering eller ofullständig utskrift: använd originalwebbplatsens utskriftsfunktion och granska manuellt. Filmer ingår inte.",
+      "path": "vard/1177/r73.pdf",
+      "automation": "1177-browser-print"
+    },
+    {
+      "id": "r74",
+      "task": "r74",
+      "title": "Navigering som fungerar utan Pi",
+      "group": "kartor",
+      "urls": [
+        "https://organicmaps.app/sv/",
+        "https://apps.apple.com/se/app/min-karta/id1495766306",
+        "https://organicmaps.app/sv/faq/bookmarks/how-to-import/"
+      ],
+      "license": "myndighet",
+      "instruction": "Hämta Sverige i Organic Maps på varje mobil. Spara hem, skolor, vård och mötesplatser. Testa omräkning till fots, på cykel och med bil. Spara även ett område i Min Karta."
+    },
+    {
+      "id": "r75",
+      "task": "r75",
+      "title": "Kartbok på papper och i mobilen",
+      "group": "kartor",
+      "urls": [
+        "https://www.lantmateriet.se/sv/kartor/vara-karttjanster/kartutskrift/",
+        "https://sl.se/reseplanering/kartor/kartor-stockholms-kommun",
+        "https://sl.se/reseplanering/kartor/spartrafikkartor"
+      ],
+      "license": "lantmateriet",
+      "instruction": "Skriv ut närområdet i 1:10 000. Lägg till regionen och alternativa utfarter i 1:50 000."
+    },
+    {
+      "id": "r76",
+      "task": "r76",
+      "title": "Lantmäteriet för Pi 5",
+      "group": "kartor",
+      "urls": [
+        "https://geotorget.lantmateriet.se/geodataprodukter/karta-150k-nedladdning-raster",
+        "https://geotorget.lantmateriet.se/geodataprodukter/topografisk-webbkarta-nedladdning-raster-api",
+        "https://geotorget.lantmateriet.se/geodataprodukter/topografi-10-nedladdning-vektor/"
+      ],
+      "license": "lantmateriet",
+      "instruction": "Välj en huvudkarta. Börja med Karta 1:50 000 eller topografisk webbkarta och komplettera med Topografi 10 lokalt. Inloggning och beställning kan krävas. Kontrollera villkoren."
+    },
+    {
+      "id": "r82",
+      "task": "r82",
+      "title": "Lokal krisinformation och egna punkter",
+      "group": "kartor",
+      "urls": [
+        "https://boende.stockholm/skydda-dig-och-ditt-hem/trygghetspunkter/"
+      ],
+      "license": "myndighet",
+      "instruction": "Spara stadens adresser. En trygghetspunkt kan vara stängd tills staden aktiverar den. Håll familjens punkter åtskilda från den öppna kartan."
+    },
+    {
+      "id": "r83",
+      "task": "r83",
+      "title": "Gör kartlagren användbara",
+      "group": "kartor",
+      "urls": [
+        "https://qgis.org/download/",
+        "https://github.com/systemed/tilemaker",
+        "https://github.com/maplibre/martin",
+        "https://github.com/maplibre/maplibre-gl-js"
+      ],
+      "license": "myndighet",
+      "instruction": "Omvandla Naturvårdsverkets koordinater från SWEREF 99 TM vid behov. Förbered kartor på Mac med QGIS eller Tilemaker. Testa en lokal karta med Martin och MapLibre, inklusive lokala typsnitt, symboler och stilfiler."
+    },
+    {
+      "id": "r84",
+      "task": "r84",
+      "title": "Dricksvatten och hygien",
+      "group": "hushall",
+      "urls": [
+        "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/vatten/tillgang-till-vatten-i-kris/",
+        "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/vatten/hygien-tvatt-och-toalett/"
+      ],
+      "license": "myndighet",
+      "instruction": "Spara råden och notera var familjen har dunkar och andra förnödenheter. Nya besked om nödvatten måste hämtas vid händelsen."
+    },
+    {
+      "id": "r85",
+      "task": "r85",
+      "title": "Matförråd och matlagning vid elavbrott",
+      "group": "hushall",
+      "urls": [
+        "https://www.livsmedelsverket.se/beredskap/hemberedskap-privatperson/matforrad",
+        "https://www.livsmedelsverket.se/beredskap/hemberedskap-privatperson/laga-mat-utan-el"
+      ],
+      "license": "myndighet",
+      "instruction": "Gör ett blad med sju dagsmenyer för hushållet, vattenåtgång och de råvaror ni brukar använda. Notera varor, mängd och datum i skafferiet."
+    },
+    {
+      "id": "r86",
+      "task": "r86",
+      "title": "El, värme och vatten",
+      "group": "hushall",
+      "urls": [
+        "https://www.energimyndigheten.se/energiberedskap/om-el-fjarrvarme-och-naturgas/El/elavbrott/"
+      ],
+      "license": "egen",
+      "instruction": "Fotografera huvudkran, gruppförteckning och värmereglage. Skriv hur värme och belysning kan styras om internet eller Home Assistant är nere. Spara kontakter till elnät, vatten, försäkringsbolag och service."
+    },
+    {
+      "id": "r87",
+      "task": "r87",
+      "title": "P4 · Exempel för Stockholm · 103,3 MHz från Nacka",
+      "group": "hushall",
+      "urls": [
+        "https://driftstatus.teracom.se/radio/frekvenstabeller/stockholm",
+        "https://www.mcf.se/sv/rad-till-privatpersoner/hemberedskap---preppa-for-en-vecka/tillgang-till-kommunikation-i-kris/"
+      ],
+      "license": "myndighet",
+      "instruction": "Prova FM med batteridrift och anteckna fungerande frekvens. Ladda telefonerna och kontrollera kablarna. En sparad webbplats ger inga nya varningar."
+    },
+    {
+      "id": "r88",
+      "task": "r88",
+      "title": "Familjeplan på papper",
+      "group": "hushall",
+      "urls": [],
+      "license": "egen",
+      "instruction": "Bestäm två mötesplatser, skolhämtning, kontakt utanför området och var ni har reservnycklar. Ge alla en kopia. Spara inga personuppgifter i den här delbara listan."
+    }
+  ]
+}

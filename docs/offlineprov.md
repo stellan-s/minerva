@@ -10,6 +10,8 @@ Gör provet när alla berörda vet att uppkopplingen tillfälligt kan försvinna
 - [ ] Zooma till en sparad plats på kartan. Kontrollera att önskade detaljnivåer finns.
 - [ ] Stäng av server och wifi. Öppna akutblad och navigera direkt i telefonen.
 - [ ] Öppna filer på reservmediet från en dator utan internet. Kontrollera ZIM, PDF och kartor.
+- [ ] Öppna [felsökningsguiden](teknik.html) och det ifyllda systemkortet på telefon utan Pi eller nät. Kontrollera även papperskopian.
+- [ ] Starta ett provat reservmedium utan originaldisken och utan internet. Återställ tjänster, monteringar och innehåll enligt systemkortet; öppna PDF och ZIM med bild från en telefon.
 - [ ] Starta reservservern med eget startmedium och kontrollera att den kan läsa kopian.
 - [ ] Återställ nätet och skriv ned datum, fel och åtgärder i en lokal logg.
 

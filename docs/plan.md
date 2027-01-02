@@ -12,6 +12,10 @@ Börja med lokala akutblad, kartor och viktiga nummer på varje telefon. Lägg o
 - Länka akuta ärenden direkt till svenska originaldokument. Undvik automatiskt genererade diagnoser och dosförslag.
 - Håll svenska Wikipedia med bilder som tillval. Prioritera engelska med bilder.
 
+### Drift och återställning före fler funktioner
+
+Spara [felsökningsguiden](teknik.html) på telefon och reservmedia. Fyll i [systemkortet](systemkort-mall.md) privat under installationen. Spara relevanta Pi-, Linux-, Kiwix- och routermanualer för de verkliga versionerna. Förbered ett startklart reservmedium och en separat innehållskopia; prova återställning utan internet och utan originaldisken innan servern räknas som färdig.
+
 ## 3. Kartor och sökning
 
 Förbered ett litet område på en arbetsdator. Prova QGIS, Tilemaker, Martin och MapLibre efter behov. Lagren ska fungera med lokala typsnitt, symboler och stilar. Mät utrymme före utökning. Använd Organic Maps i telefonerna för vägvisning.

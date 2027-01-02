@@ -1,0 +1,3 @@
+# Valfritt: behövs bara för automatiska 1177-utskrifter.
+# Använder installerad Chrome; inget extra webbläsarpaket behöver hämtas på Macen.
+playwright>=1.60,<2
